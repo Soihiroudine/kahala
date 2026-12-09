@@ -29,6 +29,7 @@ Le bouton « Aide » affiche les règles pendant la partie.
 - Ordinateur contre ordinateur, coup par coup
 
 Le jeu est accessible ici : [https://soihiroudine.github.io/kahala/](https://soihiroudine.github.io/kahala/)
+
 Testez et dites moi quoi améliorer.
 
 ## Version console
