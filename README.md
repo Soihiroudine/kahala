@@ -28,6 +28,9 @@ Le bouton « Aide » affiche les règles pendant la partie.
 - Joueur contre ordinateur (choix facile ou aléatoire)
 - Ordinateur contre ordinateur, coup par coup
 
+Le jeu est accessible ici : [https://soihiroudine.github.io/kahala/](https://soihiroudine.github.io/kahala/)
+Testez et dites moi quoi améliorer.
+
 ## Version console
 
 Pour jouer au Kahala dans le terminal, exécutez `main.py`.
