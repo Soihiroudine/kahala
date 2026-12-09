@@ -32,6 +32,11 @@ Le jeu est accessible ici : [https://soihiroudine.github.io/kahala/](https://soi
 
 Testez et dites moi quoi améliorer.
 
+L'interface :
+
+<img width="1065" height="612" alt="image" src="https://github.com/user-attachments/assets/2b8ffb71-273d-4faa-ac40-23fa46c739d3" />
+
+
 ## Version console
 
 Pour jouer au Kahala dans le terminal, exécutez `main.py`.
