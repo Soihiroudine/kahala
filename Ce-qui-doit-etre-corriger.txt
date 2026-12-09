@@ -8,3 +8,4 @@ Au fil et à mésure que je reviendrai dans le code je ferai quele code puisse a
 
 Dans la version web : il faudra corriger le sense dont les grains vons se placer,
  - les grains se deplace de 1 vers 6 et non le contraire. 
+ - Aussi vérifier les sens d'ajout des grains de l'adversaire vers son adversaire 
